@@ -1,0 +1,6 @@
+{
+	"DestinationName": "swagger_petstoreswagger_petstore",
+	"OfflineEnabled": false,
+	"SourceType": "Mobile",
+	"RestService": true
+}

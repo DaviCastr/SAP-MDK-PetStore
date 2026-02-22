@@ -1,0 +1,8 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"ActionResult": {
+		"_Name": "NavToPetCreate"
+	},
+	"PageToOpen": "/SAPMDKPetStore/Pages/PetCreate.page",
+	"ModalPage": true
+}

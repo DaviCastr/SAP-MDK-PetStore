@@ -1,0 +1,7 @@
+{
+    "mobile": {
+        "api": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/8a063d3b-e7c1-4139-aa19-9752ff085e8d/space/5a24e99a-e876-4eb0-9088-aaa6174019fd",
+        "app": "apps.dflc.mdk.restapi",
+        "destinations": []
+    }
+}

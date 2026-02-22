@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/SAPMDKPetStore/.build/SAPMDKPetStore/.build/uploadBundle.zip

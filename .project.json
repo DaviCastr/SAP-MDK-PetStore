@@ -1,0 +1,27 @@
+{
+	"Credential": "cf",
+	"CF": {
+		"Target": "https://api.cf.us10-001.hana.ondemand.com",
+		"Organization": "8a063d3b-e7c1-4139-aa19-9752ff085e8d",
+		"Space": "5a24e99a-e876-4eb0-9088-aaa6174019fd"
+	},
+	"MobileService": {
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/8a063d3b-e7c1-4139-aa19-9752ff085e8d/space/5a24e99a-e876-4eb0-9088-aaa6174019fd",
+		"AppId": "apps.dflc.mdk.restapi",
+		"Destination": [
+			"swagger_petstoreswagger_petstore"
+		],
+		"Type": "standard"
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true,
+		"Platform": "iOS & Android"
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=apps.dflc.mdk.restapi&ClientId=8a6a39b2-a9e6-4b41-82af-d3a3b53bc12a&ServerUrl=https://2c4f9ed8trial-dev-apps-dflc-mdk-restapi.cfapps.us10-001.hana.ondemand.com&SapCloudPlatformEndpoint=https://2c4f9ed8trial-dev-apps-dflc-mdk-restapi.cfapps.us10-001.hana.ondemand.com&AuthorizationEndpointUrl=https://2c4f9ed8trial-dev-apps-dflc-mdk-restapi.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://2c4f9ed8trial-dev-apps-dflc-mdk-restapi.cfapps.us10-001.hana.ondemand.com&TokenUrl=https://2c4f9ed8trial-dev-apps-dflc-mdk-restapi.cfapps.us10-001.hana.ondemand.com/oauth2/api/v1/token&multiUser=false"
+	}
+}

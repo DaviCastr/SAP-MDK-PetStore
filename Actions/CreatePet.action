@@ -1,0 +1,25 @@
+{
+	"_Type": "Action.Type.RestService.SendRequest",
+	"ActionResult": {
+		"_Name": "CreatePet"
+	},
+	"OnFailure": {
+		"Name": "/SAPMDKPetStore/Actions/GenericBannerMessage.action",
+		"Properties": {
+			"Message": "#ActionResults:CreatePet/error"
+		}
+	},
+	"OnSuccess": "/SAPMDKPetStore/Actions/CloseModalPage_Complete.action",
+	"Target": {
+		"Service": "/SAPMDKPetStore/Services/petstore.service",
+		"Path": "/pet",
+		"RequestProperties": {
+			"Method": "POST",
+			"Body": {
+				"name": "#Page:PetCreate/#Control:FCCreatePet/#Value",
+				"status": "#Page:PetCreate/#Control:FCCreateStatus/#Value"
+			},
+			"FetchCSRF": false
+		}
+	}
+}
